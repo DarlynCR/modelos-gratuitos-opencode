@@ -2,7 +2,7 @@
   "free_models": [
     "big-pickle",
     "deepseek-v4.1-flash-free",
-    "flint-40b-free",
+    "flint-1.1-free",
     "hy4-flash-free",
     "iceman-free",
     "jev-1.13-free",
@@ -14,5 +14,5 @@
     "subq-savant-1.4-free",
     "tidepool-alpha-free"
   ],
-  "last_updated": "2026-12-08T17:13:00.619046+00:00"
+  "last_updated": "2026-12-09T20:17:51.070596+00:00"
 }

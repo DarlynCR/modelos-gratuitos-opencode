@@ -1,6 +1,7 @@
 {
   "free_models": [
     "big-pickle",
+    "crux-alpha-free",
     "deepseek-v4.1-flash-1214-free",
     "flint-1.1-free",
     "hy4.1-flash-free",
@@ -12,5 +13,5 @@
     "nemotron-3.5-super-vl-free",
     "tidepool-alpha-free"
   ],
-  "last_updated": "2026-12-29T13:32:19.558548+00:00"
+  "last_updated": "2026-12-30T18:17:24.266314+00:00"
 }
